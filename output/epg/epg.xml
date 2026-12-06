@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261206044228 +0800">
+<tv date="20261206201642 +0800">
 	<channel id="CCTV1">
 		<display-name lang="zh">CCTV1</display-name>
 	</channel>
@@ -15030,80 +15030,44 @@
 	<channel id="CHC家庭影院">
 		<display-name lang="zh">CHC家庭影院</display-name>
 	</channel>
-	<programme channel="CHC家庭影院" start="20261206000000 +0800" stop="20261206012900 +0800">
+	<programme channel="CHC家庭影院" start="20261206000000 +0800" stop="20261206013000 +0800">
 		<title lang="zh">毛泽东在上海1924</title>
 	</programme>
-	<programme channel="CHC家庭影院" start="20261206012900 +0800" stop="20261206013000 +0800">
-		<title lang="zh">家庭导视</title>
+	<programme channel="CHC家庭影院" start="20261206013000 +0800" stop="20261206032500 +0800">
+		<title lang="zh">金刚：骷髅岛</title>
 	</programme>
-	<programme channel="CHC家庭影院" start="20261206013000 +0800" stop="20261206032200 +0800">
-		<title lang="zh">金刚-骷髅岛</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206032200 +0800" stop="20261206032500 +0800">
-		<title lang="zh">家庭导视</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206032500 +0800" stop="20261206052800 +0800">
+	<programme channel="CHC家庭影院" start="20261206032500 +0800" stop="20261206053000 +0800">
 		<title lang="zh">没有一顿火锅解决不了的事</title>
 	</programme>
-	<programme channel="CHC家庭影院" start="20261206052800 +0800" stop="20261206053000 +0800">
-		<title lang="zh">家庭导视</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206053000 +0800" stop="20261206070300 +0800">
+	<programme channel="CHC家庭影院" start="20261206053000 +0800" stop="20261206070500 +0800">
 		<title lang="zh">五郎八卦棍</title>
 	</programme>
-	<programme channel="CHC家庭影院" start="20261206070300 +0800" stop="20261206070500 +0800">
-		<title lang="zh">家庭导视</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206070500 +0800" stop="20261206091300 +0800">
+	<programme channel="CHC家庭影院" start="20261206070500 +0800" stop="20261206091500 +0800">
 		<title lang="zh">抓娃娃</title>
 	</programme>
-	<programme channel="CHC家庭影院" start="20261206091300 +0800" stop="20261206091500 +0800">
-		<title lang="zh">家庭导视</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206091500 +0800" stop="20261206104300 +0800">
+	<programme channel="CHC家庭影院" start="20261206091500 +0800" stop="20261206104500 +0800">
 		<title lang="zh">爱丽舍宫谜案</title>
 	</programme>
-	<programme channel="CHC家庭影院" start="20261206104300 +0800" stop="20261206104500 +0800">
-		<title lang="zh">家庭导视</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206104500 +0800" stop="20261206122400 +0800">
+	<programme channel="CHC家庭影院" start="20261206104500 +0800" stop="20261206122500 +0800">
 		<title lang="zh">命悬一枪</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206122400 +0800" stop="20261206122500 +0800">
-		<title lang="zh">家庭导视</title>
 	</programme>
 	<programme channel="CHC家庭影院" start="20261206122500 +0800" stop="20261206140500 +0800">
 		<title lang="zh">清算</title>
 	</programme>
-	<programme channel="CHC家庭影院" start="20261206140500 +0800" stop="20261206154300 +0800">
-		<title lang="zh">家庭导视,一年级生</title>
+	<programme channel="CHC家庭影院" start="20261206140500 +0800" stop="20261206154500 +0800">
+		<title lang="zh">一年级生</title>
 	</programme>
-	<programme channel="CHC家庭影院" start="20261206154300 +0800" stop="20261206154500 +0800">
-		<title lang="zh">家庭导视</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206154500 +0800" stop="20261206182800 +0800">
+	<programme channel="CHC家庭影院" start="20261206154500 +0800" stop="20261206183000 +0800">
 		<title lang="zh">细细的红线</title>
 	</programme>
-	<programme channel="CHC家庭影院" start="20261206182800 +0800" stop="20261206183000 +0800">
-		<title lang="zh">家庭导视</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206183000 +0800" stop="20261206200600 +0800">
+	<programme channel="CHC家庭影院" start="20261206183000 +0800" stop="20261206201000 +0800">
 		<title lang="zh">鹦鹉杀</title>
 	</programme>
-	<programme channel="CHC家庭影院" start="20261206200600 +0800" stop="20261206201000 +0800">
-		<title lang="zh">家庭导视</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206201000 +0800" stop="20261206215800 +0800">
+	<programme channel="CHC家庭影院" start="20261206201000 +0800" stop="20261206220000 +0800">
 		<title lang="zh">漫长的告白</title>
 	</programme>
-	<programme channel="CHC家庭影院" start="20261206215800 +0800" stop="20261206220000 +0800">
-		<title lang="zh">家庭导视</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206220000 +0800" stop="20261206235800 +0800">
+	<programme channel="CHC家庭影院" start="20261206220000 +0800" stop="20261206235900 +0800">
 		<title lang="zh">第五元素</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261206235800 +0800" stop="20261206235900 +0800">
-		<title lang="zh">家庭导视</title>
 	</programme>
 	<channel id="上海新闻综合">
 		<display-name lang="zh">上海新闻综合</display-name>
