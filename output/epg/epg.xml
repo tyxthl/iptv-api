@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261207044641 +0800">
+<tv date="20261208050246 +0800">
 	<channel id="CCTV1">
 		<display-name lang="zh">CCTV1</display-name>
 	</channel>
@@ -16847,6 +16847,270 @@
 	</programme>
 	<programme channel="山西经济" start="20261207234700 +0800" stop="20261207003000 +0800">
 		<title lang="zh">深夜剧场:局中人(33集)</title>
+	</programme>
+	<channel id="广东体育">
+		<display-name lang="zh">广东体育</display-name>
+	</channel>
+	<programme channel="广东体育" start="20261207002000 +0800" stop="20261207024000 +0800">
+		<title lang="zh">直播 2026-2027德国甲级联赛第12轮(24:30埃尔沃斯贝格vs斯图加特)</title>
+	</programme>
+	<programme channel="广东体育" start="20261207024000 +0800" stop="20261207033200 +0800">
+		<title lang="zh">重播 2027澳大利亚网球公开赛亚太区外卡赛(1)</title>
+	</programme>
+	<programme channel="广东体育" start="20261207033200 +0800" stop="20261207043400 +0800">
+		<title lang="zh">重播 2027澳大利亚网球公开赛亚太区外卡赛(2)</title>
+	</programme>
+	<programme channel="广东体育" start="20261207043400 +0800" stop="20261207050000 +0800">
+		<title lang="zh">重播 2026中甲第8轮精编版 大连鲲城vs广东广州豹</title>
+	</programme>
+	<programme channel="广东体育" start="20261207050000 +0800" stop="20261207054300 +0800">
+		<title lang="zh">重播 2026跑酷世界杯赛北京站(1)</title>
+	</programme>
+	<programme channel="广东体育" start="20261207054300 +0800" stop="20261207063900 +0800">
+		<title lang="zh">重播 第三届CBA俱乐部杯D组 广东东阳光vs浙江稠州金租</title>
+	</programme>
+	<programme channel="广东体育" start="20261207063900 +0800" stop="20261207071700 +0800">
+		<title lang="zh">重播 2026中甲第1轮精编版 广东广州豹vs宁波俱乐部</title>
+	</programme>
+	<programme channel="广东体育" start="20261207071700 +0800" stop="20261207082400 +0800">
+		<title lang="zh">重播 亚运赛场:2026年亚运会选播(0929)之一花泳集体项目</title>
+	</programme>
+	<programme channel="广东体育" start="20261207082400 +0800" stop="20261207090500 +0800">
+		<title lang="zh">重播 2026年广东省城市足球超级联赛第1轮精编版 广州vs江门</title>
+	</programme>
+	<programme channel="广东体育" start="20261207090500 +0800" stop="20261207095000 +0800">
+		<title lang="zh">重播 2026中甲第5轮精编版 广东广州豹vs梅州客家</title>
+	</programme>
+	<programme channel="广东体育" start="20261207095000 +0800" stop="20261207113000 +0800">
+		<title lang="zh">直播 第十六届中国国际航空航天博览会开幕日直播特别节目</title>
+	</programme>
+	<programme channel="广东体育" start="20261207113000 +0800" stop="20261207120400 +0800">
+		<title lang="zh">重播 26-27德甲第7轮精编版 弗赖堡vs拜仁慕尼黑</title>
+	</programme>
+	<programme channel="广东体育" start="20261207120400 +0800" stop="20261207131900 +0800">
+		<title lang="zh">重播 出奇智胜(992)</title>
+	</programme>
+	<programme channel="广东体育" start="20261207131900 +0800" stop="20261207132800 +0800">
+		<title lang="zh">重播 广货行天下主题形象片 广货 让世界更美好</title>
+	</programme>
+	<programme channel="广东体育" start="20261207132800 +0800" stop="20261207143700 +0800">
+		<title lang="zh">重播 亚运赛场:2026年亚运会选播(0929)之二 乒乓球女双决赛 男单决赛</title>
+	</programme>
+	<programme channel="广东体育" start="20261207143700 +0800" stop="20261207151600 +0800">
+		<title lang="zh">重播 2026中甲第16轮精编版 宁波俱乐部vs广东广州豹</title>
+	</programme>
+	<programme channel="广东体育" start="20261207151600 +0800" stop="20261207153600 +0800">
+		<title lang="zh">重播 点燃21城烟花2026粤超联赛全景回顾</title>
+	</programme>
+	<programme channel="广东体育" start="20261207153600 +0800" stop="20261207165100 +0800">
+		<title lang="zh">重播 羽乐无限:2026世界羽联世界巡回赛韩国公开赛精选(1)女双1/4决赛 陈樊淑湉/罗徐敏vs岩永铃/中西贵映</title>
+	</programme>
+	<programme channel="广东体育" start="20261207165100 +0800" stop="20261207180700 +0800">
+		<title lang="zh">重播 2027澳大利亚网球公开赛亚太区外卡赛(2) 女单半决赛 施晗vs朴昭炫</title>
+	</programme>
+	<programme channel="广东体育" start="20261207180700 +0800" stop="20261207181500 +0800">
+		<title lang="zh">重播 广货行天下主题形象片 广货 让世界更美好</title>
+	</programme>
+	<programme channel="广东体育" start="20261207181500 +0800" stop="20261207190000 +0800">
+		<title lang="zh">重播 2026年广东省城市足球超级联赛总决赛 深圳vs东莞</title>
+	</programme>
+	<programme channel="广东体育" start="20261207190000 +0800" stop="20261207192100 +0800">
+		<title lang="zh">直播 体育世界</title>
+	</programme>
+	<programme channel="广东体育" start="20261207192100 +0800" stop="20261207213000 +0800">
+		<title lang="zh">直播 2026-2027CBA中国男子篮球职业联赛常规赛第10轮(19:35深圳马可波罗vs浙江稠州金租)</title>
+	</programme>
+	<programme channel="广东体育" start="20261207213000 +0800" stop="20261207231300 +0800">
+		<title lang="zh">实况延播 2026-2027CBA中国男子篮球职业联赛常规赛第10轮(19:35福建晋江文旅vs广州智都集团)</title>
+	</programme>
+	<programme channel="广东体育" start="20261207231300 +0800" stop="20261207233900 +0800">
+		<title lang="zh">首播 26-27德甲第12轮精编版 埃尔沃斯贝格vs斯图加特</title>
+	</programme>
+	<programme channel="广东体育" start="20261207234900 +0800" stop="20261207235900 +0800">
+		<title lang="zh">重播 2026F1第16站巴林大奖赛正赛</title>
+	</programme>
+	<channel id="广东新闻">
+		<display-name lang="zh">广东新闻</display-name>
+	</channel>
+	<programme channel="广东新闻" start="20261207000000 +0800" stop="20261207003000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207003000 +0800" stop="20261207005000 +0800">
+		<title lang="zh">老广的味道</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207005000 +0800" stop="20261207010000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207010000 +0800" stop="20261207014500 +0800">
+		<title lang="zh">今日一线</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207014500 +0800" stop="20261207020500 +0800">
+		<title lang="zh">老广的味道</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207020500 +0800" stop="20261207054000 +0800">
+		<title lang="zh">今日关注</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207054000 +0800" stop="20261207060000 +0800">
+		<title lang="zh">权威访谈</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207060000 +0800" stop="20261207063000 +0800">
+		<title lang="zh">大湾区经济新闻</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207063000 +0800" stop="20261207070100 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207070100 +0800" stop="20261207073500 +0800">
+		<title lang="zh">今日关注</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207073500 +0800" stop="20261207080000 +0800">
+		<title lang="zh">新闻大视野</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207080000 +0800" stop="20261207083000 +0800">
+		<title lang="zh">广东新闻联播</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207083000 +0800" stop="20261207090000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207090000 +0800" stop="20261207093000 +0800">
+		<title lang="zh">大湾区经济新闻</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207093000 +0800" stop="20261207095000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207095000 +0800" stop="20261207113000 +0800">
+		<title lang="zh">蓝天砺翼——第十六届中国航展大直播</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207113000 +0800" stop="20261207120000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207120000 +0800" stop="20261207123000 +0800">
+		<title lang="zh">午间新闻</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207123000 +0800" stop="20261207130000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207130000 +0800" stop="20261207133000 +0800">
+		<title lang="zh">老广的味道</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207133000 +0800" stop="20261207140000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207140000 +0800" stop="20261207144000 +0800">
+		<title lang="zh">正点播报</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207144000 +0800" stop="20261207150000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207150000 +0800" stop="20261207153000 +0800">
+		<title lang="zh">正点播报</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207153000 +0800" stop="20261207160000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207160000 +0800" stop="20261207163000 +0800">
+		<title lang="zh">正点播报</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207163000 +0800" stop="20261207170000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207170000 +0800" stop="20261207173000 +0800">
+		<title lang="zh">正点播报</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207173000 +0800" stop="20261207180000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207180000 +0800" stop="20261207183000 +0800">
+		<title lang="zh">正点播报</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207183000 +0800" stop="20261207190000 +0800">
+		<title lang="zh">爱了 广货</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207190000 +0800" stop="20261207192500 +0800">
+		<title lang="zh">正点播报</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207192500 +0800" stop="20261207193000 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207193000 +0800" stop="20261207200000 +0800">
+		<title lang="zh">广东新闻联播</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207200000 +0800" stop="20261207203000 +0800">
+		<title lang="zh">直播广东</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207203000 +0800" stop="20261207205000 +0800">
+		<title lang="zh">老广的味道</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207205000 +0800" stop="20261207210000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207210000 +0800" stop="20261207211000 +0800">
+		<title lang="zh">社会纵横</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207211000 +0800" stop="20261207213000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207213000 +0800" stop="20261207220500 +0800">
+		<title lang="zh">今日一线</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207220500 +0800" stop="20261207222000 +0800">
+		<title lang="zh">广粤甄选</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207222000 +0800" stop="20261207223000 +0800">
+		<title lang="zh">社会纵横</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207223000 +0800" stop="20261207230000 +0800">
+		<title lang="zh">新闻夜线</title>
+	</programme>
+	<programme channel="广东新闻" start="20261207230000 +0800" stop="20261207235000 +0800">
+		<title lang="zh">今日关注</title>
+	</programme>
+	<channel id="广东珠江">
+		<display-name lang="zh">广东珠江</display-name>
+	</channel>
+	<programme channel="广东珠江" start="20261207003500 +0800" stop="20261207012000 +0800">
+		<title lang="zh">今日关注(重播)</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207012000 +0800" stop="20261207060000 +0800">
+		<title lang="zh">电视剧:下一站婚姻(8-13)</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207060000 +0800" stop="20261207070000 +0800">
+		<title lang="zh">系列短剧:外来媳妇本地郎</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207070000 +0800" stop="20261207075500 +0800">
+		<title lang="zh">今日关注(重播)</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207075500 +0800" stop="20261207164500 +0800">
+		<title lang="zh">传奇剧场:五台山抗日传奇独立连(31-37完)</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207164500 +0800" stop="20261207165500 +0800">
+		<title lang="zh">了不起的农科人</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207165500 +0800" stop="20261207171000 +0800">
+		<title lang="zh">健康一百岁</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207171000 +0800" stop="20261207175000 +0800">
+		<title lang="zh">粤韵风华</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207175000 +0800" stop="20261207180000 +0800">
+		<title lang="zh">今日财经</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207180000 +0800" stop="20261207190000 +0800">
+		<title lang="zh">珠江新闻</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207190000 +0800" stop="20261207200000 +0800">
+		<title lang="zh">珠江剧场:流光之城(26)</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207200000 +0800" stop="20261207210000 +0800">
+		<title lang="zh">珠江剧场:流光之城(27)</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207210000 +0800" stop="20261207221000 +0800">
+		<title lang="zh">今日关注</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207221000 +0800" stop="20261207230500 +0800">
+		<title lang="zh">王牌剧场:血染大青山(25)</title>
+	</programme>
+	<programme channel="广东珠江" start="20261207230500 +0800" stop="20261207235500 +0800">
+		<title lang="zh">王牌剧场:血染大青山(26)</title>
 	</programme>
 	<channel id="广西国际">
 		<display-name lang="zh">广西国际</display-name>
