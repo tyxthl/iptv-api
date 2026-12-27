@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261227025831 +0800">
+<tv date="20261227183255 +0800">
 	<channel id="CCTV1">
 		<display-name lang="zh">CCTV1</display-name>
 	</channel>
@@ -12960,122 +12960,164 @@
 	<programme channel="广元公共" start="20261227234000 +0800" stop="20261227235900 +0800">
 		<title lang="zh">有一说一(重播)</title>
 	</programme>
+	<channel id="广西国际">
+		<display-name lang="zh">广西国际</display-name>
+	</channel>
+	<programme channel="广西国际" start="20261227000000 +0800" stop="20261227014000 +0800">
+		<title lang="zh">经典剧场：40集：大山的女儿 3-4</title>
+	</programme>
+	<programme channel="广西国际" start="20261227014000 +0800" stop="20261227022500 +0800">
+		<title lang="zh">家住青山绿水间--澜湄花开（第五集）</title>
+	</programme>
+	<programme channel="广西国际" start="20261227022500 +0800" stop="20261227043000 +0800">
+		<title lang="zh">时光剧场：40集：长乐曲 1-3</title>
+	</programme>
+	<programme channel="广西国际" start="20261227043000 +0800" stop="20261227051500 +0800">
+		<title lang="zh">家住青山绿水间--澜湄花开（第六集）</title>
+	</programme>
+	<programme channel="广西国际" start="20261227051500 +0800" stop="20261227053000 +0800">
+		<title lang="zh">大美广西</title>
+	</programme>
+	<programme channel="广西国际" start="20261227053000 +0800" stop="20261227073000 +0800">
+		<title lang="zh">天下剧场：40集：爱情进化论 14-16</title>
+	</programme>
+	<programme channel="广西国际" start="20261227073000 +0800" stop="20261227081500 +0800">
+		<title lang="zh">中外纪录片展播</title>
+	</programme>
+	<programme channel="广西国际" start="20261227081500 +0800" stop="20261227082000 +0800">
+		<title lang="zh">《呼·应》</title>
+	</programme>
+	<programme channel="广西国际" start="20261227082000 +0800" stop="20261227100000 +0800">
+		<title lang="zh">经典剧场：40集：大山的女儿 5-6</title>
+	</programme>
+	<programme channel="广西国际" start="20261227100000 +0800" stop="20261227103000 +0800">
+		<title lang="zh">广西新闻</title>
+	</programme>
+	<programme channel="广西国际" start="20261227103000 +0800" stop="20261227110000 +0800">
+		<title lang="zh">新闻·观见</title>
+	</programme>
+	<programme channel="广西国际" start="20261227110000 +0800" stop="20261227131500 +0800">
+		<title lang="zh">时光剧场：40集：长乐曲 4-6</title>
+	</programme>
+	<programme channel="广西国际" start="20261227131500 +0800" stop="20261227133000 +0800">
+		<title lang="zh">《呼·应》</title>
+	</programme>
+	<programme channel="广西国际" start="20261227133000 +0800" stop="20261227160000 +0800">
+		<title lang="zh">天下剧场：40集：爱情进化论 17-19</title>
+	</programme>
+	<programme channel="广西国际" start="20261227160000 +0800" stop="20261227163000 +0800">
+		<title lang="zh">广西新闻</title>
+	</programme>
+	<programme channel="广西国际" start="20261227163000 +0800" stop="20261227170000 +0800">
+		<title lang="zh">新闻·观见</title>
+	</programme>
+	<programme channel="广西国际" start="20261227170000 +0800" stop="20261227183000 +0800">
+		<title lang="zh">经典剧场：40集：大山的女儿 7-8</title>
+	</programme>
+	<programme channel="广西国际" start="20261227183000 +0800" stop="20261227205500 +0800">
+		<title lang="zh">时光剧场：40集：长乐曲 7-9</title>
+	</programme>
+	<programme channel="广西国际" start="20261227205500 +0800" stop="20261227210000 +0800">
+		<title lang="zh">《呼·应》</title>
+	</programme>
+	<programme channel="广西国际" start="20261227210000 +0800" stop="20261227213000 +0800">
+		<title lang="zh">发展之路-大道同行（老挝）（上）</title>
+	</programme>
+	<programme channel="广西国际" start="20261227213000 +0800" stop="20261227214500 +0800">
+		<title lang="zh">大美广西--文化中国行特别节目</title>
+	</programme>
+	<programme channel="广西国际" start="20261227214500 +0800" stop="20261227235900 +0800">
+		<title lang="zh">天下剧场：40集：爱情进化论 20-22</title>
+	</programme>
 	<channel id="广西新闻">
 		<display-name lang="zh">广西新闻</display-name>
 	</channel>
-	<programme channel="广西新闻" start="20261227000000 +0800" stop="20261227010000 +0800">
-		<title lang="zh">新闻在线</title>
+	<programme channel="广西新闻" start="20261227003000 +0800" stop="20261227004500 +0800">
+		<title lang="zh">广西故事(重播)</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227010000 +0800" stop="20261227012500 +0800">
-		<title lang="zh">海丝路</title>
+	<programme channel="广西新闻" start="20261227004500 +0800" stop="20261227014500 +0800">
+		<title lang="zh">在线大搜索（重播）</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227012500 +0800" stop="20261227015500 +0800">
-		<title lang="zh">新闻第一击</title>
+	<programme channel="广西新闻" start="20261227014500 +0800" stop="20261227021500 +0800">
+		<title lang="zh">新闻·观见（重播）</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227015500 +0800" stop="20261227025000 +0800">
-		<title lang="zh">在线大搜索</title>
+	<programme channel="广西新闻" start="20261227021500 +0800" stop="20261227031500 +0800">
+		<title lang="zh">在线大搜索（重播）</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227025000 +0800" stop="20261227035000 +0800">
-		<title lang="zh">海案线</title>
+	<programme channel="广西新闻" start="20261227031500 +0800" stop="20261227041500 +0800">
+		<title lang="zh">新闻在线(重播)</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227035000 +0800" stop="20261227042000 +0800">
-		<title lang="zh">健身型动力</title>
+	<programme channel="广西新闻" start="20261227041500 +0800" stop="20261227051500 +0800">
+		<title lang="zh">新闻在线(重播)</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227042000 +0800" stop="20261227045000 +0800">
-		<title lang="zh">财智有道</title>
+	<programme channel="广西新闻" start="20261227051500 +0800" stop="20261227060000 +0800">
+		<title lang="zh">在线大搜索（重播）</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227045000 +0800" stop="20261227051000 +0800">
-		<title lang="zh">新华纵横</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227051000 +0800" stop="20261227055500 +0800">
-		<title lang="zh">观点致胜</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227055500 +0800" stop="20261227063000 +0800">
-		<title lang="zh">海丝路</title>
+	<programme channel="广西新闻" start="20261227060000 +0800" stop="20261227063000 +0800">
+		<title lang="zh">新闻·观见（重播）</title>
 	</programme>
 	<programme channel="广西新闻" start="20261227063000 +0800" stop="20261227070000 +0800">
-		<title lang="zh">新闻第一击</title>
+		<title lang="zh">广西新闻(重播)</title>
 	</programme>
 	<programme channel="广西新闻" start="20261227070000 +0800" stop="20261227080000 +0800">
-		<title lang="zh">新闻在线</title>
+		<title lang="zh">在线大搜索(重播)</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227080000 +0800" stop="20261227084500 +0800">
-		<title lang="zh">收藏马未都</title>
+	<programme channel="广西新闻" start="20261227080000 +0800" stop="20261227090000 +0800">
+		<title lang="zh">新闻在线(重播)</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227084500 +0800" stop="20261227091000 +0800">
-		<title lang="zh">海丝路</title>
+	<programme channel="广西新闻" start="20261227090000 +0800" stop="20261227093000 +0800">
+		<title lang="zh">新闻·观见（重播）</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227091000 +0800" stop="20261227100000 +0800">
-		<title lang="zh">在线大搜索</title>
+	<programme channel="广西新闻" start="20261227093000 +0800" stop="20261227103000 +0800">
+		<title lang="zh">在线大搜索(重播)</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227100000 +0800" stop="20261227102500 +0800">
-		<title lang="zh">准点直播间</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227102500 +0800" stop="20261227110000 +0800">
-		<title lang="zh">海案线</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227110000 +0800" stop="20261227112000 +0800">
-		<title lang="zh">准点直播间</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227112000 +0800" stop="20261227115000 +0800">
-		<title lang="zh">主播说案</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227115000 +0800" stop="20261227120000 +0800">
-		<title lang="zh">风云快报</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227120000 +0800" stop="20261227123000 +0800">
-		<title lang="zh">准点直播间</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227123000 +0800" stop="20261227130000 +0800">
-		<title lang="zh">广西新闻</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227130000 +0800" stop="20261227141000 +0800">
-		<title lang="zh">新闻在线</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227141000 +0800" stop="20261227144000 +0800">
-		<title lang="zh">财智有道</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227144000 +0800" stop="20261227150000 +0800">
+	<programme channel="广西新闻" start="20261227103000 +0800" stop="20261227104500 +0800">
 		<title lang="zh">大美广西</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227150000 +0800" stop="20261227152000 +0800">
-		<title lang="zh">准点直播间</title>
+	<programme channel="广西新闻" start="20261227104500 +0800" stop="20261227111000 +0800">
+		<title lang="zh">新闻·观见（重播）</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227152000 +0800" stop="20261227163000 +0800">
+	<programme channel="广西新闻" start="20261227111000 +0800" stop="20261227120000 +0800">
+		<title lang="zh">在线大搜索(重播)</title>
+	</programme>
+	<programme channel="广西新闻" start="20261227120000 +0800" stop="20261227123000 +0800">
+		<title lang="zh">正午播报(直播)</title>
+	</programme>
+	<programme channel="广西新闻" start="20261227123000 +0800" stop="20261227133000 +0800">
+		<title lang="zh">在线大搜索(重播)</title>
+	</programme>
+	<programme channel="广西新闻" start="20261227133000 +0800" stop="20261227135500 +0800">
+		<title lang="zh">广西新闻(重播)</title>
+	</programme>
+	<programme channel="广西新闻" start="20261227135500 +0800" stop="20261227145000 +0800">
+		<title lang="zh">新闻在线(重播)</title>
+	</programme>
+	<programme channel="广西新闻" start="20261227145000 +0800" stop="20261227152000 +0800">
+		<title lang="zh">正午播报(重播)</title>
+	</programme>
+	<programme channel="广西新闻" start="20261227152000 +0800" stop="20261227173000 +0800">
+		<title lang="zh">直播：2026-2027年广西县级足球超级联赛</title>
+	</programme>
+	<programme channel="广西新闻" start="20261227173000 +0800" stop="20261227180000 +0800">
+		<title lang="zh">大美广西(重播)</title>
+	</programme>
+	<programme channel="广西新闻" start="20261227180000 +0800" stop="20261227190000 +0800">
 		<title lang="zh">在线大搜索</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227163000 +0800" stop="20261227170000 +0800">
-		<title lang="zh">广西故事</title>
+	<programme channel="广西新闻" start="20261227190000 +0800" stop="20261227213000 +0800">
+		<title lang="zh">直播：2026-2027年广西县级足球超级联赛</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227170000 +0800" stop="20261227175500 +0800">
-		<title lang="zh">海案线</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227175500 +0800" stop="20261227183000 +0800">
-		<title lang="zh">新闻第一击</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227183000 +0800" stop="20261227193000 +0800">
-		<title lang="zh">在线大搜索</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227193000 +0800" stop="20261227200000 +0800">
+	<programme channel="广西新闻" start="20261227213000 +0800" stop="20261227220000 +0800">
 		<title lang="zh">广西新闻</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227200000 +0800" stop="20261227210000 +0800">
-		<title lang="zh">海案线</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227210000 +0800" stop="20261227220000 +0800">
+	<programme channel="广西新闻" start="20261227220000 +0800" stop="20261227230000 +0800">
 		<title lang="zh">新闻在线</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227220000 +0800" stop="20261227223000 +0800">
+	<programme channel="广西新闻" start="20261227230000 +0800" stop="20261227233000 +0800">
 		<title lang="zh">凡事说理</title>
 	</programme>
-	<programme channel="广西新闻" start="20261227223000 +0800" stop="20261227223500 +0800">
-		<title lang="zh">风云快报</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227223500 +0800" stop="20261227230500 +0800">
-		<title lang="zh">经济新观察</title>
-	</programme>
-	<programme channel="广西新闻" start="20261227230500 +0800" stop="20261227020000 +0800">
-		<title lang="zh">观点致胜</title>
+	<programme channel="广西新闻" start="20261227233000 +0800" stop="20261227235900 +0800">
+		<title lang="zh">纪录广西</title>
 	</programme>
 	<channel id="攀枝花新闻综合">
 		<display-name lang="zh">攀枝花新闻综合</display-name>
@@ -14778,68 +14820,92 @@
 	<channel id="河南民生">
 		<display-name lang="zh">河南民生</display-name>
 	</channel>
-	<programme channel="河南民生" start="20261227001000 +0800" stop="20261227005600 +0800">
-		<title lang="zh">民生棋牌汇</title>
+	<programme channel="河南民生" start="20261227001000 +0800" stop="20261227005300 +0800">
+		<title lang="zh">睡不着剧场一密使之江都谍影</title>
 	</programme>
-	<programme channel="河南民生" start="20261227005600 +0800" stop="20261227064000 +0800">
-		<title lang="zh">睡不着剧场:我的绝密生涯</title>
+	<programme channel="河南民生" start="20261227005300 +0800" stop="20261227013600 +0800">
+		<title lang="zh">睡不着剧场二密使之江都谍影</title>
 	</programme>
-	<programme channel="河南民生" start="20261227064000 +0800" stop="20261227074000 +0800">
-		<title lang="zh">小莉帮忙大参考(重播)</title>
+	<programme channel="河南民生" start="20261227013600 +0800" stop="20261227021900 +0800">
+		<title lang="zh">睡不着剧场三密使之江都谍影</title>
 	</programme>
-	<programme channel="河南民生" start="20261227074000 +0800" stop="20261227081500 +0800">
+	<programme channel="河南民生" start="20261227021900 +0800" stop="20261227030200 +0800">
+		<title lang="zh">睡不着剧场四密使之江都谍影</title>
+	</programme>
+	<programme channel="河南民生" start="20261227030200 +0800" stop="20261227034500 +0800">
+		<title lang="zh">睡不着剧场五密使之江都谍影</title>
+	</programme>
+	<programme channel="河南民生" start="20261227034500 +0800" stop="20261227042800 +0800">
+		<title lang="zh">睡不着剧场六密使之江都谍影</title>
+	</programme>
+	<programme channel="河南民生" start="20261227042800 +0800" stop="20261227051100 +0800">
+		<title lang="zh">睡不着剧场七密使之江都谍影</title>
+	</programme>
+	<programme channel="河南民生" start="20261227051100 +0800" stop="20261227055400 +0800">
+		<title lang="zh">睡不着剧场八密使之江都谍影</title>
+	</programme>
+	<programme channel="河南民生" start="20261227055400 +0800" stop="20261227063700 +0800">
+		<title lang="zh">睡不着剧场九密使之江都谍影</title>
+	</programme>
+	<programme channel="河南民生" start="20261227063700 +0800" stop="20261227072000 +0800">
+		<title lang="zh">睡不着剧场十密使之江都谍影</title>
+	</programme>
+	<programme channel="河南民生" start="20261227072000 +0800" stop="20261227075000 +0800">
 		<title lang="zh">上午好时光</title>
 	</programme>
-	<programme channel="河南民生" start="20261227081500 +0800" stop="20261227084500 +0800">
-		<title lang="zh">乐淘天下</title>
+	<programme channel="河南民生" start="20261227075000 +0800" stop="20261227082500 +0800">
+		<title lang="zh">上午好时光一</title>
+	</programme>
+	<programme channel="河南民生" start="20261227082500 +0800" stop="20261227084500 +0800">
+		<title lang="zh">上午好时光</title>
 	</programme>
 	<programme channel="河南民生" start="20261227084500 +0800" stop="20261227092000 +0800">
-		<title lang="zh">上午好时光</title>
+		<title lang="zh">上午好时光二</title>
 	</programme>
-	<programme channel="河南民生" start="20261227092000 +0800" stop="20261227102500 +0800">
-		<title lang="zh">上午好时光</title>
+	<programme channel="河南民生" start="20261227092000 +0800" stop="20261227095500 +0800">
+		<title lang="zh">上午好时光三</title>
 	</programme>
-	<programme channel="河南民生" start="20261227102500 +0800" stop="20261227104500 +0800">
-		<title lang="zh">乐淘天下</title>
+	<programme channel="河南民生" start="20261227095500 +0800" stop="20261227104500 +0800">
+		<title lang="zh">上午好时光四</title>
 	</programme>
 	<programme channel="河南民生" start="20261227104500 +0800" stop="20261227131000 +0800">
-		<title lang="zh">大象直播间(午间)</title>
+		<title lang="zh">大象直播间直播版</title>
 	</programme>
 	<programme channel="河南民生" start="20261227131000 +0800" stop="20261227133000 +0800">
-		<title lang="zh">乐淘天下</title>
+		<title lang="zh">天涯共此诗民生</title>
 	</programme>
 	<programme channel="河南民生" start="20261227133000 +0800" stop="20261227143300 +0800">
-		<title lang="zh">棋牌汇(重播)</title>
+		<title lang="zh">棋牌汇重播</title>
 	</programme>
 	<programme channel="河南民生" start="20261227143300 +0800" stop="20261227153100 +0800">
-		<title lang="zh">棋牌汇扩大版(重播)</title>
+		<title lang="zh">棋牌汇扩大版重播</title>
 	</programme>
 	<programme channel="河南民生" start="20261227153100 +0800" stop="20261227153900 +0800">
 		<title lang="zh">乐淘天下</title>
 	</programme>
-	<programme channel="河南民生" start="20261227153900 +0800" stop="20261227165400 +0800">
-		<title lang="zh">双升英雄会(重播)</title>
+	<programme channel="河南民生" start="20261227153900 +0800" stop="20261227161900 +0800">
+		<title lang="zh">双升英雄会重播上</title>
+	</programme>
+	<programme channel="河南民生" start="20261227161900 +0800" stop="20261227165400 +0800">
+		<title lang="zh">双升英雄会重播下</title>
 	</programme>
 	<programme channel="河南民生" start="20261227165400 +0800" stop="20261227165500 +0800">
-		<title lang="zh">节目预告</title>
+		<title lang="zh">香香美食预告</title>
 	</programme>
 	<programme channel="河南民生" start="20261227165500 +0800" stop="20261227172500 +0800">
-		<title lang="zh">乐淘天下</title>
+		<title lang="zh">民生棋牌汇重播</title>
 	</programme>
 	<programme channel="河南民生" start="20261227172500 +0800" stop="20261227180500 +0800">
-		<title lang="zh">大象直播间(下午)</title>
+		<title lang="zh">香香美食</title>
 	</programme>
 	<programme channel="河南民生" start="20261227180500 +0800" stop="20261227193500 +0800">
-		<title lang="zh">小莉帮忙大参考</title>
+		<title lang="zh">小莉帮忙大参考直播</title>
 	</programme>
 	<programme channel="河南民生" start="20261227193500 +0800" stop="20261227201000 +0800">
 		<title lang="zh">民生精华版</title>
 	</programme>
-	<programme channel="河南民生" start="20261227201000 +0800" stop="20261227205700 +0800">
-		<title lang="zh">香香美食</title>
-	</programme>
-	<programme channel="河南民生" start="20261227205700 +0800" stop="20261227210500 +0800">
-		<title lang="zh">乐淘天下</title>
+	<programme channel="河南民生" start="20261227201000 +0800" stop="20261227210500 +0800">
+		<title lang="zh">民生棋牌汇</title>
 	</programme>
 	<programme channel="河南民生" start="20261227210500 +0800" stop="20261227220500 +0800">
 		<title lang="zh">棋牌汇特别版</title>
@@ -14847,11 +14913,110 @@
 	<programme channel="河南民生" start="20261227220500 +0800" stop="20261227221200 +0800">
 		<title lang="zh">乐淘天下</title>
 	</programme>
-	<programme channel="河南民生" start="20261227221200 +0800" stop="20261227232000 +0800">
-		<title lang="zh">双升英雄会</title>
+	<programme channel="河南民生" start="20261227221200 +0800" stop="20261227224600 +0800">
+		<title lang="zh">双升英雄会上</title>
+	</programme>
+	<programme channel="河南民生" start="20261227224600 +0800" stop="20261227232000 +0800">
+		<title lang="zh">双升英雄会下</title>
 	</programme>
 	<programme channel="河南民生" start="20261227232000 +0800" stop="20261227235900 +0800">
 		<title lang="zh">棋牌汇扩大版</title>
+	</programme>
+	<channel id="河南都市">
+		<display-name lang="zh">河南都市</display-name>
+	</channel>
+	<programme channel="河南都市" start="20261227000000 +0800" stop="20261227005500 +0800">
+		<title lang="zh">精彩剧场黎明破晓前</title>
+	</programme>
+	<programme channel="河南都市" start="20261227005500 +0800" stop="20261227015000 +0800">
+		<title lang="zh">精彩剧场黎明破晓前</title>
+	</programme>
+	<programme channel="河南都市" start="20261227015000 +0800" stop="20261227024500 +0800">
+		<title lang="zh">精彩剧场黎明破晓前</title>
+	</programme>
+	<programme channel="河南都市" start="20261227024500 +0800" stop="20261227032000 +0800">
+		<title lang="zh">重播高清河南新闻联播</title>
+	</programme>
+	<programme channel="河南都市" start="20261227032000 +0800" stop="20261227041500 +0800">
+		<title lang="zh">精彩剧场黎明破晓前</title>
+	</programme>
+	<programme channel="河南都市" start="20261227041500 +0800" stop="20261227051000 +0800">
+		<title lang="zh">精彩剧场黎明破晓前</title>
+	</programme>
+	<programme channel="河南都市" start="20261227051000 +0800" stop="20261227060500 +0800">
+		<title lang="zh">精彩剧场黎明破晓前</title>
+	</programme>
+	<programme channel="河南都市" start="20261227060500 +0800" stop="20261227072000 +0800">
+		<title lang="zh">精彩剧场黎明破晓前</title>
+	</programme>
+	<programme channel="河南都市" start="20261227072000 +0800" stop="20261227083000 +0800">
+		<title lang="zh">精品剧场儿女的战争</title>
+	</programme>
+	<programme channel="河南都市" start="20261227083000 +0800" stop="20261227092000 +0800">
+		<title lang="zh">精品剧场儿女的战争</title>
+	</programme>
+	<programme channel="河南都市" start="20261227092000 +0800" stop="20261227095000 +0800">
+		<title lang="zh">精品剧场儿女的战争</title>
+	</programme>
+	<programme channel="河南都市" start="20261227095000 +0800" stop="20261227110000 +0800">
+		<title lang="zh">精品剧场儿女的战争</title>
+	</programme>
+	<programme channel="河南都市" start="20261227110000 +0800" stop="20261227115500 +0800">
+		<title lang="zh">精品剧场儿女的战争</title>
+	</programme>
+	<programme channel="河南都市" start="20261227115500 +0800" stop="20261227131000 +0800">
+		<title lang="zh">午间剧场伏击</title>
+	</programme>
+	<programme channel="河南都市" start="20261227131000 +0800" stop="20261227140000 +0800">
+		<title lang="zh">午间剧场伏击</title>
+	</programme>
+	<programme channel="河南都市" start="20261227140000 +0800" stop="20261227143000 +0800">
+		<title lang="zh">都市报道重播</title>
+	</programme>
+	<programme channel="河南都市" start="20261227143000 +0800" stop="20261227150000 +0800">
+		<title lang="zh">二套技能大本营</title>
+	</programme>
+	<programme channel="河南都市" start="20261227150000 +0800" stop="20261227154000 +0800">
+		<title lang="zh">二套调解第一线</title>
+	</programme>
+	<programme channel="河南都市" start="20261227154000 +0800" stop="20261227165000 +0800">
+		<title lang="zh">精选剧场叛逆者</title>
+	</programme>
+	<programme channel="河南都市" start="20261227165000 +0800" stop="20261227174000 +0800">
+		<title lang="zh">精选剧场叛逆者</title>
+	</programme>
+	<programme channel="河南都市" start="20261227174000 +0800" stop="20261227181000 +0800">
+		<title lang="zh">二套都市大医生</title>
+	</programme>
+	<programme channel="河南都市" start="20261227181000 +0800" stop="20261227183000 +0800">
+		<title lang="zh">都市报道录播</title>
+	</programme>
+	<programme channel="河南都市" start="20261227183000 +0800" stop="20261227185000 +0800">
+		<title lang="zh">都市报道录播</title>
+	</programme>
+	<programme channel="河南都市" start="20261227185000 +0800" stop="20261227191000 +0800">
+		<title lang="zh">都市报道录播</title>
+	</programme>
+	<programme channel="河南都市" start="20261227191000 +0800" stop="20261227193000 +0800">
+		<title lang="zh">都市报道录播</title>
+	</programme>
+	<programme channel="河南都市" start="20261227193000 +0800" stop="20261227201200 +0800">
+		<title lang="zh">提案进行时</title>
+	</programme>
+	<programme channel="河南都市" start="20261227201200 +0800" stop="20261227210500 +0800">
+		<title lang="zh">新都市剧场中国家庭之母爱</title>
+	</programme>
+	<programme channel="河南都市" start="20261227210500 +0800" stop="20261227222700 +0800">
+		<title lang="zh">新都市剧场中国家庭之母爱</title>
+	</programme>
+	<programme channel="河南都市" start="20261227222700 +0800" stop="20261227223000 +0800">
+		<title lang="zh">天天福彩</title>
+	</programme>
+	<programme channel="河南都市" start="20261227223000 +0800" stop="20261227231000 +0800">
+		<title lang="zh">午夜剧场幸福向前走</title>
+	</programme>
+	<programme channel="河南都市" start="20261227231000 +0800" stop="20261227235900 +0800">
+		<title lang="zh">午夜剧场幸福向前走</title>
 	</programme>
 	<channel id="法治天地">
 		<display-name lang="zh">法治天地</display-name>
@@ -15153,152 +15318,1061 @@
 	<channel id="浙江公共新闻">
 		<display-name lang="zh">浙江公共新闻</display-name>
 	</channel>
-	<programme channel="浙江公共新闻" start="20261227000000 +0800" stop="20261227010000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227000000 +0800" stop="20261227003100 +0800">
+		<title lang="zh">黄金时间2026-360</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227010000 +0800" stop="20261227020000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227003100 +0800" stop="20261227010100 +0800">
+		<title lang="zh">靓丽之窗2026-360</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227020000 +0800" stop="20261227030000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227010100 +0800" stop="20261227011100 +0800">
+		<title lang="zh">黄金时间2026-360</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227030000 +0800" stop="20261227040000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227011100 +0800" stop="20261227014100 +0800">
+		<title lang="zh">靓丽之窗2026-360</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227040000 +0800" stop="20261227050000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227014100 +0800" stop="20261227015100 +0800">
+		<title lang="zh">黄金时间2026-360</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227050000 +0800" stop="20261227060000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227015100 +0800" stop="20261227022100 +0800">
+		<title lang="zh">靓丽之窗2026-360</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227060000 +0800" stop="20261227070000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227022100 +0800" stop="20261227023900 +0800">
+		<title lang="zh">12.26新闻大直播重播版</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227070000 +0800" stop="20261227080000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227023900 +0800" stop="20261227024300 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之天赋觉醒</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227080000 +0800" stop="20261227090000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227024300 +0800" stop="20261227030300 +0800">
+		<title lang="zh">姐妹花幸福里2026-309</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227090000 +0800" stop="20261227100000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227030300 +0800" stop="20261227035100 +0800">
+		<title lang="zh">看见中国2025-022</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227100000 +0800" stop="20261227110000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227035100 +0800" stop="20261227041100 +0800">
+		<title lang="zh">养生大国医（技审）2026-052（周六周日）</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227110000 +0800" stop="20261227120000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227041100 +0800" stop="20261227043100 +0800">
+		<title lang="zh">12.26浙江警视</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227120000 +0800" stop="20261227130000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227043100 +0800" stop="20261227044900 +0800">
+		<title lang="zh">12.26新闻大直播重播版</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227130000 +0800" stop="20261227140000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227044900 +0800" stop="20261227045200 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之天赋觉醒</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227140000 +0800" stop="20261227150000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227045200 +0800" stop="20261227054000 +0800">
+		<title lang="zh">看见中国2025-022</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227150000 +0800" stop="20261227160000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227054000 +0800" stop="20261227060000 +0800">
+		<title lang="zh">养生大国医（技审）2026-052（周六周日）</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227160000 +0800" stop="20261227170000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227060000 +0800" stop="20261227064800 +0800">
+		<title lang="zh">看见中国2025-023</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227170000 +0800" stop="20261227180000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227064800 +0800" stop="20261227065200 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之天赋觉醒</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227180000 +0800" stop="20261227190000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227065200 +0800" stop="20261227070400 +0800">
+		<title lang="zh">乡村振兴浙江行2026-052</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227190000 +0800" stop="20261227200000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227070400 +0800" stop="20261227072200 +0800">
+		<title lang="zh">12.26新闻大直播重播版</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227200000 +0800" stop="20261227210000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227072200 +0800" stop="20261227074200 +0800">
+		<title lang="zh">12.26浙江警视</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227210000 +0800" stop="20261227220000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227074200 +0800" stop="20261227074300 +0800">
+		<title lang="zh">10.1公共白天广告1</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227220000 +0800" stop="20261227230000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227074300 +0800" stop="20261227080300 +0800">
+		<title lang="zh">姐妹花幸福里2026-309</title>
 	</programme>
-	<programme channel="浙江公共新闻" start="20261227230000 +0800" stop="20261227000000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江公共新闻" start="20261227080300 +0800" stop="20261227080600 +0800">
+		<title lang="zh">12.1藏文堂</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227080600 +0800" stop="20261227082600 +0800">
+		<title lang="zh">养生大国医（技审）2026-052（周六周日）</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227082600 +0800" stop="20261227082600 +0800">
+		<title lang="zh">10.1公共白天广告2</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227082600 +0800" stop="20261227083800 +0800">
+		<title lang="zh">乡村振兴浙江行2026-052</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227083800 +0800" stop="20261227083900 +0800">
+		<title lang="zh">12.23爱眼公益宣传片</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227083900 +0800" stop="20261227085700 +0800">
+		<title lang="zh">12.26新闻大直播重播版</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227085700 +0800" stop="20261227090100 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之天赋觉醒</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227090100 +0800" stop="20261227092100 +0800">
+		<title lang="zh">养生大国医（技审）2026-052（周六周日）</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227092100 +0800" stop="20261227092200 +0800">
+		<title lang="zh">10.1公共白天广告3</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227092200 +0800" stop="20261227094200 +0800">
+		<title lang="zh">12.26浙江警视</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227094200 +0800" stop="20261227094300 +0800">
+		<title lang="zh">10.1公共白天广告4</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227094300 +0800" stop="20261227095300 +0800">
+		<title lang="zh">爱的选择2026-045</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227095300 +0800" stop="20261227101900 +0800">
+		<title lang="zh">12.23哈喽美好家健康生活</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227101900 +0800" stop="20261227104900 +0800">
+		<title lang="zh">爱的选择2026-046</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227104900 +0800" stop="20261227110100 +0800">
+		<title lang="zh">跟着档案去旅行2026-052</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227110100 +0800" stop="20261227113100 +0800">
+		<title lang="zh">12.23美好浙生活品牌推广老花镜</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227113100 +0800" stop="20261227114000 +0800">
+		<title lang="zh">12.26时代新风</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227114000 +0800" stop="20261227115200 +0800">
+		<title lang="zh">乡村振兴浙江行2026-052</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227115200 +0800" stop="20261227124000 +0800">
+		<title lang="zh">看见中国2025-023</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227124000 +0800" stop="20261227124100 +0800">
+		<title lang="zh">10.1公共白天广告5</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227124100 +0800" stop="20261227124100 +0800">
+		<title lang="zh">12.23爱眼公益宣传片</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227124100 +0800" stop="20261227130100 +0800">
+		<title lang="zh">姐妹花幸福里2026-309</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227130100 +0800" stop="20261227130400 +0800">
+		<title lang="zh">12.1藏文堂</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227130400 +0800" stop="20261227132200 +0800">
+		<title lang="zh">12.26新闻大直播重播版</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227132200 +0800" stop="20261227132300 +0800">
+		<title lang="zh">10.1公共白天广告6</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227132300 +0800" stop="20261227134300 +0800">
+		<title lang="zh">养生大国医（技审）2026-052（周六周日）</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227134300 +0800" stop="20261227134300 +0800">
+		<title lang="zh">12.23爱眼公益宣传片</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227134300 +0800" stop="20261227135500 +0800">
+		<title lang="zh">乡村振兴浙江行2026-052</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227135500 +0800" stop="20261227140000 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之天赋觉醒</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227140000 +0800" stop="20261227140900 +0800">
+		<title lang="zh">爱的选择2026-047</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227140900 +0800" stop="20261227143600 +0800">
+		<title lang="zh">12.23哈喽美好家健康生活</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227143600 +0800" stop="20261227144500 +0800">
+		<title lang="zh">爱的选择2026-048</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227144500 +0800" stop="20261227151200 +0800">
+		<title lang="zh">12.23哈喽美好家健康生活</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227151200 +0800" stop="20261227151300 +0800">
+		<title lang="zh">10.1公共白天广告7</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227151300 +0800" stop="20261227153300 +0800">
+		<title lang="zh">养生大国医（技审）2026-052（周六周日）</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227153300 +0800" stop="20261227155300 +0800">
+		<title lang="zh">12.26浙江警视</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227155300 +0800" stop="20261227155300 +0800">
+		<title lang="zh">12.23爱眼公益宣传片</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227155300 +0800" stop="20261227155900 +0800">
+		<title lang="zh">车行天下2026-052</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227155900 +0800" stop="20261227160000 +0800">
+		<title lang="zh">12.23爱眼公益宣传片</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227160000 +0800" stop="20261227162000 +0800">
+		<title lang="zh">姐妹花幸福里2026-309</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227162000 +0800" stop="20261227163800 +0800">
+		<title lang="zh">12.26新闻大直播重播版</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227163800 +0800" stop="20261227164300 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之天赋觉醒</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227164300 +0800" stop="20261227165500 +0800">
+		<title lang="zh">跟着档案去旅行2026-052</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227165500 +0800" stop="20261227170400 +0800">
+		<title lang="zh">美好浙生活2026-097（日间版）</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227170400 +0800" stop="20261227170500 +0800">
+		<title lang="zh">广电公益宣传片之成就更好的自己</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227170500 +0800" stop="20261227171700 +0800">
+		<title lang="zh">乡村振兴浙江行2026-052</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227171700 +0800" stop="20261227172800 +0800">
+		<title lang="zh">12.27了不起的家乡</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227172800 +0800" stop="20261227174800 +0800">
+		<title lang="zh">养生大国医（技审）2026-052（周六周日）</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227174800 +0800" stop="20261227175300 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之天赋觉醒</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227175300 +0800" stop="20261227180000 +0800">
+		<title lang="zh">车报道2026-026</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227180000 +0800" stop="20261227182600 +0800">
+		<title lang="zh">直播新闻大直播</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227182600 +0800" stop="20261227183200 +0800">
+		<title lang="zh">小强悦读会2026-052</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227183200 +0800" stop="20261227183200 +0800">
+		<title lang="zh">12.23爱眼公益宣传片</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227183200 +0800" stop="20261227183700 +0800">
+		<title lang="zh">12.27浙江警视</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227183700 +0800" stop="20261227184300 +0800">
+		<title lang="zh">12.18公共晚间广告5</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227184300 +0800" stop="20261227185400 +0800">
+		<title lang="zh">12.18公共晚间广告6</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227185400 +0800" stop="20261227185400 +0800">
+		<title lang="zh">6.7公共晚间广告1</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227185400 +0800" stop="20261227190400 +0800">
+		<title lang="zh">哈喽，美好家2026-039</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227190400 +0800" stop="20261227190500 +0800">
+		<title lang="zh">12.23爱眼公益宣传片</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227190500 +0800" stop="20261227191700 +0800">
+		<title lang="zh">乡村振兴浙江行2026-052</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227191700 +0800" stop="20261227192000 +0800">
+		<title lang="zh">12.27教育大视野</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227192000 +0800" stop="20261227192000 +0800">
+		<title lang="zh">12.23爱眼公益宣传片</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227192000 +0800" stop="20261227192500 +0800">
+		<title lang="zh">体育最前线（公共）2026-484</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227192500 +0800" stop="20261227194500 +0800">
+		<title lang="zh">养生大国医（技审）2026-052（周六周日）</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227194500 +0800" stop="20261227195000 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之天赋觉醒</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227195000 +0800" stop="20261227201000 +0800">
+		<title lang="zh">姐妹花幸福里2026-309</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227201000 +0800" stop="20261227201300 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之未来求助</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227201300 +0800" stop="20261227202500 +0800">
+		<title lang="zh">乡村振兴浙江行2026-052</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227202500 +0800" stop="20261227205400 +0800">
+		<title lang="zh">公共特别节目2025-006（党课开讲啦）</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227205400 +0800" stop="20261227205900 +0800">
+		<title lang="zh">体育最前线（公共）2026-484</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227205900 +0800" stop="20261227210000 +0800">
+		<title lang="zh">12.1公共晚间广告10</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227210000 +0800" stop="20261227212100 +0800">
+		<title lang="zh">12.27浙江新闻联播</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227212100 +0800" stop="20261227212100 +0800">
+		<title lang="zh">12.23爱眼公益宣传片</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227212100 +0800" stop="20261227212600 +0800">
+		<title lang="zh">固定垫片5分钟</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227212600 +0800" stop="20261227212800 +0800">
+		<title lang="zh">固定垫片2分钟</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227212800 +0800" stop="20261227214600 +0800">
+		<title lang="zh">12.27新闻大直播重播版</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227214600 +0800" stop="20261227214700 +0800">
+		<title lang="zh">1.1公共晚间广告12</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227214700 +0800" stop="20261227220500 +0800">
+		<title lang="zh">文化浙江大讲堂2026-052</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227220500 +0800" stop="20261227221500 +0800">
+		<title lang="zh">黄金时间2026-361</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227221500 +0800" stop="20261227224500 +0800">
+		<title lang="zh">靓丽之窗2026-361</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227224500 +0800" stop="20261227225500 +0800">
+		<title lang="zh">黄金时间2026-361</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227225500 +0800" stop="20261227232500 +0800">
+		<title lang="zh">靓丽之窗2026-361</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227232500 +0800" stop="20261227233500 +0800">
+		<title lang="zh">黄金时间2026-361</title>
+	</programme>
+	<programme channel="浙江公共新闻" start="20261227233500 +0800" stop="20261227235900 +0800">
+		<title lang="zh">靓丽之窗2026-361</title>
+	</programme>
+	<channel id="浙江国际">
+		<display-name lang="zh">浙江国际</display-name>
+	</channel>
+	<programme channel="浙江国际" start="20261227000000 +0800" stop="20261227000200 +0800">
+		<title lang="zh">串编时段包装2026-12-27第01段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227000200 +0800" stop="20261227002700 +0800">
+		<title lang="zh">《大禹治水》1（海外版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227002700 +0800" stop="20261227002800 +0800">
+		<title lang="zh">串编时段包装2026-12-27第02段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227002800 +0800" stop="20261227005900 +0800">
+		<title lang="zh">精编综艺三2026-005（我来到你的家乡）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227005900 +0800" stop="20261227010900 +0800">
+		<title lang="zh">黄金时间2026-360</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227010900 +0800" stop="20261227011300 +0800">
+		<title lang="zh">串编时段包装2026-12-27第06段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227011300 +0800" stop="20261227012300 +0800">
+		<title lang="zh">黄金时间2026-360</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227012300 +0800" stop="20261227012400 +0800">
+		<title lang="zh">串编时段包装2026-12-27第21段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227012400 +0800" stop="20261227014400 +0800">
+		<title lang="zh">发现浙江2026-050（中文版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227014400 +0800" stop="20261227014700 +0800">
+		<title lang="zh">串编时段包装2026-12-27第07段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227014700 +0800" stop="20261227023100 +0800">
+		<title lang="zh">《婚内婚外（海外版权）》12（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227023100 +0800" stop="20261227023400 +0800">
+		<title lang="zh">串编时段包装2026-12-27第08段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227023400 +0800" stop="20261227031800 +0800">
+		<title lang="zh">《婚内婚外（海外版权）》13（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227031800 +0800" stop="20261227032100 +0800">
+		<title lang="zh">串编时段包装2026-12-27第09段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227032100 +0800" stop="20261227040500 +0800">
+		<title lang="zh">《婚内婚外（海外版权）》14（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227040500 +0800" stop="20261227040800 +0800">
+		<title lang="zh">串编时段包装2026-12-27第15段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227040800 +0800" stop="20261227045200 +0800">
+		<title lang="zh">《追风者（海外版权）》3（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227045200 +0800" stop="20261227053700 +0800">
+		<title lang="zh">《追风者（海外版权）》4（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227053700 +0800" stop="20261227054000 +0800">
+		<title lang="zh">串编时段包装2026-12-27第12段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227054000 +0800" stop="20261227062500 +0800">
+		<title lang="zh">《小日子》26（海外版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227062500 +0800" stop="20261227062800 +0800">
+		<title lang="zh">串编时段包装2026-12-27第13段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227062800 +0800" stop="20261227071300 +0800">
+		<title lang="zh">《九重紫（海外版权）》1（海外版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227071300 +0800" stop="20261227071600 +0800">
+		<title lang="zh">串编时段包装2026-12-27第14段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227071600 +0800" stop="20261227080000 +0800">
+		<title lang="zh">《九重紫（海外版权）》2（海外版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227080000 +0800" stop="20261227080100 +0800">
+		<title lang="zh">串编时段包装2026-12-27第16段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227080100 +0800" stop="20261227082600 +0800">
+		<title lang="zh">《大禹治水》1（海外版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227082600 +0800" stop="20261227082700 +0800">
+		<title lang="zh">串编时段包装2026-12-27第02段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227082700 +0800" stop="20261227085800 +0800">
+		<title lang="zh">精编综艺三2026-005（我来到你的家乡）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227085800 +0800" stop="20261227090800 +0800">
+		<title lang="zh">黄金时间2026-360</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227090800 +0800" stop="20261227091200 +0800">
+		<title lang="zh">串编时段包装2026-12-27第06段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227091200 +0800" stop="20261227092200 +0800">
+		<title lang="zh">黄金时间2026-360</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227092200 +0800" stop="20261227092300 +0800">
+		<title lang="zh">串编时段包装2026-12-27第21段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227092300 +0800" stop="20261227094300 +0800">
+		<title lang="zh">发现浙江2026-050（中文版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227094300 +0800" stop="20261227094600 +0800">
+		<title lang="zh">串编时段包装2026-12-27第07段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227094600 +0800" stop="20261227103000 +0800">
+		<title lang="zh">《婚内婚外（海外版权）》12（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227103000 +0800" stop="20261227103300 +0800">
+		<title lang="zh">串编时段包装2026-12-27第08段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227103300 +0800" stop="20261227111700 +0800">
+		<title lang="zh">《婚内婚外（海外版权）》13（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227111700 +0800" stop="20261227112000 +0800">
+		<title lang="zh">串编时段包装2026-12-27第09段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227112000 +0800" stop="20261227120400 +0800">
+		<title lang="zh">《婚内婚外（海外版权）》14（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227120400 +0800" stop="20261227120700 +0800">
+		<title lang="zh">串编时段包装2026-12-27第15段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227120700 +0800" stop="20261227125200 +0800">
+		<title lang="zh">《追风者（海外版权）》3（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227125200 +0800" stop="20261227133600 +0800">
+		<title lang="zh">《追风者（海外版权）》4（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227133600 +0800" stop="20261227133900 +0800">
+		<title lang="zh">串编时段包装2026-12-27第12段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227133900 +0800" stop="20261227142400 +0800">
+		<title lang="zh">《小日子》26（海外版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227142400 +0800" stop="20261227142700 +0800">
+		<title lang="zh">串编时段包装2026-12-27第13段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227142700 +0800" stop="20261227151200 +0800">
+		<title lang="zh">《九重紫（海外版权）》1（海外版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227151200 +0800" stop="20261227151500 +0800">
+		<title lang="zh">串编时段包装2026-12-27第14段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227151500 +0800" stop="20261227160000 +0800">
+		<title lang="zh">《九重紫（海外版权）》2（海外版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227160000 +0800" stop="20261227160100 +0800">
+		<title lang="zh">串编时段包装2026-12-27第16段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227160100 +0800" stop="20261227162600 +0800">
+		<title lang="zh">《大禹治水》1（海外版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227162600 +0800" stop="20261227162700 +0800">
+		<title lang="zh">串编时段包装2026-12-27第02段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227162700 +0800" stop="20261227165800 +0800">
+		<title lang="zh">精编综艺三2026-005（我来到你的家乡）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227165800 +0800" stop="20261227170800 +0800">
+		<title lang="zh">黄金时间2026-360</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227170800 +0800" stop="20261227171200 +0800">
+		<title lang="zh">串编时段包装2026-12-27第06段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227171200 +0800" stop="20261227172200 +0800">
+		<title lang="zh">黄金时间2026-360</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227172200 +0800" stop="20261227172300 +0800">
+		<title lang="zh">串编时段包装2026-12-27第21段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227172300 +0800" stop="20261227174300 +0800">
+		<title lang="zh">发现浙江2026-050（中文版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227174300 +0800" stop="20261227174600 +0800">
+		<title lang="zh">串编时段包装2026-12-27第07段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227174600 +0800" stop="20261227183000 +0800">
+		<title lang="zh">《婚内婚外（海外版权）》12（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227183000 +0800" stop="20261227183300 +0800">
+		<title lang="zh">串编时段包装2026-12-27第08段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227183300 +0800" stop="20261227191700 +0800">
+		<title lang="zh">《婚内婚外（海外版权）》13（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227191700 +0800" stop="20261227192000 +0800">
+		<title lang="zh">串编时段包装2026-12-27第09段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227192000 +0800" stop="20261227200400 +0800">
+		<title lang="zh">《婚内婚外（海外版权）》14（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227200400 +0800" stop="20261227200700 +0800">
+		<title lang="zh">串编时段包装2026-12-27第15段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227200700 +0800" stop="20261227205100 +0800">
+		<title lang="zh">《追风者（海外版权）》3（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227205100 +0800" stop="20261227213600 +0800">
+		<title lang="zh">《追风者（海外版权）》4（海外播出版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227213600 +0800" stop="20261227213900 +0800">
+		<title lang="zh">串编时段包装2026-12-27第12段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227213900 +0800" stop="20261227222400 +0800">
+		<title lang="zh">《小日子》26（海外版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227222400 +0800" stop="20261227222700 +0800">
+		<title lang="zh">串编时段包装2026-12-27第13段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227222700 +0800" stop="20261227231200 +0800">
+		<title lang="zh">《九重紫（海外版权）》1（海外版）</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227231200 +0800" stop="20261227231500 +0800">
+		<title lang="zh">串编时段包装2026-12-27第14段</title>
+	</programme>
+	<programme channel="浙江国际" start="20261227231500 +0800" stop="20261227235900 +0800">
+		<title lang="zh">《九重紫（海外版权）》2（海外版）</title>
 	</programme>
 	<channel id="浙江少儿">
 		<display-name lang="zh">浙江少儿</display-name>
 	</channel>
-	<programme channel="浙江少儿" start="20261227000000 +0800" stop="20261227010000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227000000 +0800" stop="20261227001300 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227010000 +0800" stop="20261227020000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227001300 +0800" stop="20261227002600 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》7（少儿高清版）</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227020000 +0800" stop="20261227030000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227002600 +0800" stop="20261227003000 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227030000 +0800" stop="20261227040000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227003000 +0800" stop="20261227004300 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》8（少儿高清版）</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227040000 +0800" stop="20261227050000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227004300 +0800" stop="20261227004700 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227050000 +0800" stop="20261227060000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227004700 +0800" stop="20261227005900 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》18（少儿高清版）</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227060000 +0800" stop="20261227070000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227005900 +0800" stop="20261227010400 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227070000 +0800" stop="20261227080000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227010400 +0800" stop="20261227011600 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》19（少儿高清版）</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227080000 +0800" stop="20261227090000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227011600 +0800" stop="20261227012000 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227090000 +0800" stop="20261227100000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227012000 +0800" stop="20261227013200 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》20（少儿高清版）</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227100000 +0800" stop="20261227110000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227013200 +0800" stop="20261227013600 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227110000 +0800" stop="20261227120000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227013600 +0800" stop="20261227014800 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》21（少儿高清版）</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227120000 +0800" stop="20261227130000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227014800 +0800" stop="20261227015300 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227130000 +0800" stop="20261227140000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227015300 +0800" stop="20261227020500 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》22（少儿高清版）</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227140000 +0800" stop="20261227150000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227020500 +0800" stop="20261227020900 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227150000 +0800" stop="20261227160000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227020900 +0800" stop="20261227022200 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》5（少儿高清版）</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227160000 +0800" stop="20261227170000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227022200 +0800" stop="20261227022600 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227170000 +0800" stop="20261227180000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227022600 +0800" stop="20261227023900 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》6（少儿高清版）</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227180000 +0800" stop="20261227190000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227023900 +0800" stop="20261227024300 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227190000 +0800" stop="20261227200000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227024300 +0800" stop="20261227025600 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》7（少儿高清版）</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227200000 +0800" stop="20261227210000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227025600 +0800" stop="20261227030100 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227210000 +0800" stop="20261227220000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227030100 +0800" stop="20261227031400 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》8（少儿高清版）</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227220000 +0800" stop="20261227230000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227031400 +0800" stop="20261227031800 +0800">
+		<title lang="zh">公益广告5月21日版</title>
 	</programme>
-	<programme channel="浙江少儿" start="20261227230000 +0800" stop="20261227000000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="浙江少儿" start="20261227031800 +0800" stop="20261227033000 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》18（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227033000 +0800" stop="20261227033400 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227033400 +0800" stop="20261227034600 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》19（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227034600 +0800" stop="20261227035100 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227035100 +0800" stop="20261227040300 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》20（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227040300 +0800" stop="20261227040700 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227040700 +0800" stop="20261227041900 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》21（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227041900 +0800" stop="20261227042300 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227042300 +0800" stop="20261227043500 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》22（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227043500 +0800" stop="20261227043900 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227043900 +0800" stop="20261227045200 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》5（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227045200 +0800" stop="20261227045700 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227045700 +0800" stop="20261227051000 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》6（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227051000 +0800" stop="20261227051400 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227051400 +0800" stop="20261227052700 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》7（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227052700 +0800" stop="20261227053100 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227053100 +0800" stop="20261227054400 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》8（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227054400 +0800" stop="20261227054800 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227054800 +0800" stop="20261227060000 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》21（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227060000 +0800" stop="20261227060100 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227060100 +0800" stop="20261227060500 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227060500 +0800" stop="20261227061800 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》8（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227061800 +0800" stop="20261227062000 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227062000 +0800" stop="20261227063300 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》9（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227063300 +0800" stop="20261227063400 +0800">
+		<title lang="zh">超高清公益广告2.13版1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227063400 +0800" stop="20261227063600 +0800">
+		<title lang="zh">12.1S广告3</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227063600 +0800" stop="20261227064900 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》10（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227064900 +0800" stop="20261227065000 +0800">
+		<title lang="zh">12.1S广告4</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227065000 +0800" stop="20261227070300 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》11（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227070300 +0800" stop="20261227070500 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227070500 +0800" stop="20261227071800 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》12（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227071800 +0800" stop="20261227072000 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227072000 +0800" stop="20261227075000 +0800">
+		<title lang="zh">《《海天雄鹰》》40（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227075000 +0800" stop="20261227075000 +0800">
+		<title lang="zh">奥运冠军禁毒反兴奋剂男子射击篇</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227075000 +0800" stop="20261227075200 +0800">
+		<title lang="zh">12.1S广告3</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227075200 +0800" stop="20261227080400 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》22（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227080400 +0800" stop="20261227080600 +0800">
+		<title lang="zh">12.1S广告4</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227080600 +0800" stop="20261227081800 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》23（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227081800 +0800" stop="20261227081900 +0800">
+		<title lang="zh">青少年健康成长公益广告7.22版7</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227081900 +0800" stop="20261227082000 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227082000 +0800" stop="20261227083200 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》24（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227083200 +0800" stop="20261227083400 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227083400 +0800" stop="20261227084600 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》25（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227084600 +0800" stop="20261227084800 +0800">
+		<title lang="zh">12.1S广告3</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227084800 +0800" stop="20261227090000 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》26（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227090000 +0800" stop="20261227090100 +0800">
+		<title lang="zh">青少年健康成长公益广告7.22版8</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227090100 +0800" stop="20261227090300 +0800">
+		<title lang="zh">12.1S广告4</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227090300 +0800" stop="20261227091600 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》8（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227091600 +0800" stop="20261227091800 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227091800 +0800" stop="20261227093000 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》9（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227093000 +0800" stop="20261227093100 +0800">
+		<title lang="zh">好易购20周年台庆宣12.31止</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227093100 +0800" stop="20261227093300 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227093300 +0800" stop="20261227094600 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》10（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227094600 +0800" stop="20261227094700 +0800">
+		<title lang="zh">12.1S广告3</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227094700 +0800" stop="20261227100000 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》11（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227100000 +0800" stop="20261227100200 +0800">
+		<title lang="zh">12.1S广告4</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227100200 +0800" stop="20261227100400 +0800">
+		<title lang="zh">少儿频道节目32026-026（少儿国医馆（2026））</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227100400 +0800" stop="20261227103400 +0800">
+		<title lang="zh">《《海天雄鹰》》41（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227103400 +0800" stop="20261227103600 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227103600 +0800" stop="20261227110600 +0800">
+		<title lang="zh">《《海天雄鹰》》42（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227110600 +0800" stop="20261227110600 +0800">
+		<title lang="zh">2026获奖公益广告10.10版1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227110600 +0800" stop="20261227110800 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227110800 +0800" stop="20261227113800 +0800">
+		<title lang="zh">《《海天雄鹰》》43（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227113800 +0800" stop="20261227113900 +0800">
+		<title lang="zh">集团公益广告10.27版2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227113900 +0800" stop="20261227114100 +0800">
+		<title lang="zh">12.1S广告3</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227114100 +0800" stop="20261227121100 +0800">
+		<title lang="zh">《《海天雄鹰》》44（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227121100 +0800" stop="20261227121300 +0800">
+		<title lang="zh">集团公益广告10.27版1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227121300 +0800" stop="20261227121400 +0800">
+		<title lang="zh">12.1S广告4</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227121400 +0800" stop="20261227125400 +0800">
+		<title lang="zh">研学浙江22026-001（少年浙视界2026版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227125400 +0800" stop="20261227125800 +0800">
+		<title lang="zh">最好的未来（春晚开始前止）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227125800 +0800" stop="20261227125900 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227125900 +0800" stop="20261227131100 +0800">
+		<title lang="zh">《《我的哪吒与变形金刚（一）》》25（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227131100 +0800" stop="20261227131200 +0800">
+		<title lang="zh">奥运冠军禁毒反兴奋剂男子射击篇</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227131200 +0800" stop="20261227131400 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227131400 +0800" stop="20261227134400 +0800">
+		<title lang="zh">《《海天雄鹰》》45（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227134400 +0800" stop="20261227134500 +0800">
+		<title lang="zh">青少年健康成长公益广告7.22版10</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227134500 +0800" stop="20261227134600 +0800">
+		<title lang="zh">12.1S广告3</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227134600 +0800" stop="20261227141600 +0800">
+		<title lang="zh">《《海天雄鹰》》46（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227141600 +0800" stop="20261227141800 +0800">
+		<title lang="zh">集团公益广告10.27版1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227141800 +0800" stop="20261227142000 +0800">
+		<title lang="zh">12.1S广告4</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227142000 +0800" stop="20261227145000 +0800">
+		<title lang="zh">《《海天雄鹰》》47（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227145000 +0800" stop="20261227145000 +0800">
+		<title lang="zh">好易购20周年台庆宣12.31止</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227145000 +0800" stop="20261227145200 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227145200 +0800" stop="20261227152200 +0800">
+		<title lang="zh">《《海天雄鹰》》48（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227152200 +0800" stop="20261227152300 +0800">
+		<title lang="zh">少儿宣传片2025-001（《一起去看外面的世界》公益广告）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227152300 +0800" stop="20261227152500 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227152500 +0800" stop="20261227155500 +0800">
+		<title lang="zh">《《海天雄鹰》》49（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227155500 +0800" stop="20261227155800 +0800">
+		<title lang="zh">最好的未来（春晚开始前止）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227155800 +0800" stop="20261227160000 +0800">
+		<title lang="zh">12.1S广告3</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227160000 +0800" stop="20261227161200 +0800">
+		<title lang="zh">《《乐比大冒险第二季》》58（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227161200 +0800" stop="20261227161300 +0800">
+		<title lang="zh">超高清公益广告2.13版2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227161300 +0800" stop="20261227161400 +0800">
+		<title lang="zh">12.1S广告4</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227161400 +0800" stop="20261227162600 +0800">
+		<title lang="zh">《《乐比大冒险第二季》》59（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227162600 +0800" stop="20261227162800 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227162800 +0800" stop="20261227164000 +0800">
+		<title lang="zh">《《乐比大冒险第二季》》60（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227164000 +0800" stop="20261227164100 +0800">
+		<title lang="zh">2026获奖公益广告10.10版2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227164100 +0800" stop="20261227164300 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227164300 +0800" stop="20261227164900 +0800">
+		<title lang="zh">《《新开心球第一季》》9（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227164900 +0800" stop="20261227165100 +0800">
+		<title lang="zh">12.1S广告3</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227165100 +0800" stop="20261227165700 +0800">
+		<title lang="zh">《《新开心球第一季》》10（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227165700 +0800" stop="20261227165900 +0800">
+		<title lang="zh">珍爱生命远离毒品</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227165900 +0800" stop="20261227170000 +0800">
+		<title lang="zh">12.1S广告4</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227170000 +0800" stop="20261227171000 +0800">
+		<title lang="zh">《《奶龙搞怪大作战2》》1（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227171000 +0800" stop="20261227171200 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227171200 +0800" stop="20261227172200 +0800">
+		<title lang="zh">《《奶龙搞怪大作战2》》2（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227172200 +0800" stop="20261227172400 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227172400 +0800" stop="20261227173400 +0800">
+		<title lang="zh">《《奶龙搞怪大作战2》》3（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227173400 +0800" stop="20261227173500 +0800">
+		<title lang="zh">少儿宣传片2025-001（《一起去看外面的世界》公益广告）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227173500 +0800" stop="20261227173700 +0800">
+		<title lang="zh">12.1S广告3</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227173700 +0800" stop="20261227174900 +0800">
+		<title lang="zh">《《梦幻镇之成长日记》》103（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227174900 +0800" stop="20261227175000 +0800">
+		<title lang="zh">12.1S广告4</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227175000 +0800" stop="20261227180200 +0800">
+		<title lang="zh">《《梦幻镇之成长日记》》104（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227180200 +0800" stop="20261227180400 +0800">
+		<title lang="zh">青少年健康成长公益广告7.22版8</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227180400 +0800" stop="20261227180600 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227180600 +0800" stop="20261227181300 +0800">
+		<title lang="zh">《《叽哩与咕噜（第三季）》》7（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227181300 +0800" stop="20261227181400 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227181400 +0800" stop="20261227182100 +0800">
+		<title lang="zh">《《叽哩与咕噜（第三季）》》8（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227182100 +0800" stop="20261227182200 +0800">
+		<title lang="zh">好易购20周年台庆宣12.31止</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227182200 +0800" stop="20261227182300 +0800">
+		<title lang="zh">12.1S广告3</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227182300 +0800" stop="20261227183000 +0800">
+		<title lang="zh">《《叽哩与咕噜（第三季）》》9（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227183000 +0800" stop="20261227183200 +0800">
+		<title lang="zh">12.1S广告4</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227183200 +0800" stop="20261227183900 +0800">
+		<title lang="zh">《《叽哩与咕噜（第三季）》》10（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227183900 +0800" stop="20261227184100 +0800">
+		<title lang="zh">青少年健康成长公益广告7.22版13</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227184100 +0800" stop="20261227184200 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227184200 +0800" stop="20261227184800 +0800">
+		<title lang="zh">《《霸王龙雷奇第二季》》47（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227184800 +0800" stop="20261227184900 +0800">
+		<title lang="zh">好易购20周年台庆宣12.31止</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227184900 +0800" stop="20261227185000 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227185000 +0800" stop="20261227185600 +0800">
+		<title lang="zh">《《霸王龙雷奇第二季》》48（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227185600 +0800" stop="20261227185800 +0800">
+		<title lang="zh">12.1S广告3</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227185800 +0800" stop="20261227190000 +0800">
+		<title lang="zh">少儿频道节目32026-026（少儿国医馆（2026））</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227190000 +0800" stop="20261227191300 +0800">
+		<title lang="zh">《《宇宙护卫队之钢甲风暴》》16（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227191300 +0800" stop="20261227191500 +0800">
+		<title lang="zh">12.1S广告4</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227191500 +0800" stop="20261227192800 +0800">
+		<title lang="zh">《《宇宙护卫队之钢甲风暴》》17（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227192800 +0800" stop="20261227193000 +0800">
+		<title lang="zh">12.1S广告1</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227193000 +0800" stop="20261227213000 +0800">
+		<title lang="zh">CBA篮球赛（浙江稠州金租～宁波町渥）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227213000 +0800" stop="20261227214200 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》9（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227214200 +0800" stop="20261227214600 +0800">
+		<title lang="zh">最好的未来（春晚开始前止）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227214600 +0800" stop="20261227215900 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》10（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227215900 +0800" stop="20261227220000 +0800">
+		<title lang="zh">12.1S广告2</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227220000 +0800" stop="20261227223000 +0800">
+		<title lang="zh">《《亲爱的仇敌》》12（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227223000 +0800" stop="20261227223200 +0800">
+		<title lang="zh">超高清公益广告2.13版5</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227223200 +0800" stop="20261227230200 +0800">
+		<title lang="zh">《《亲爱的仇敌》》13（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227230200 +0800" stop="20261227233200 +0800">
+		<title lang="zh">《《亲爱的仇敌》》14（高清少儿片尾版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227233200 +0800" stop="20261227233800 +0800">
+		<title lang="zh">《《霸王龙雷奇第二季》》49（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227233800 +0800" stop="20261227234200 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227234200 +0800" stop="20261227235500 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》9（少儿高清版）</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227235500 +0800" stop="20261227235900 +0800">
+		<title lang="zh">公益广告5月21日版</title>
+	</programme>
+	<programme channel="浙江少儿" start="20261227235900 +0800" stop="20261227235900 +0800">
+		<title lang="zh">《《奇妙萌可之魔法甜心》》10（少儿高清版）</title>
 	</programme>
 	<channel id="浙江教科影视">
 		<display-name lang="zh">浙江教科影视</display-name>
@@ -16547,6 +17621,168 @@
 	</programme>
 	<programme channel="浙江教育" start="20261227235100 +0800" stop="20261227235900 +0800">
 		<title lang="zh">12.27小强热线（重播）</title>
+	</programme>
+	<channel id="浙江数码时代">
+		<display-name lang="zh">浙江数码时代</display-name>
+	</channel>
+	<programme channel="浙江数码时代" start="20261227000000 +0800" stop="20261227080000 +0800">
+		<title lang="zh">检修</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227080000 +0800" stop="20261227083000 +0800">
+		<title lang="zh">红色档案（数码）2022-361</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227083000 +0800" stop="20261227091800 +0800">
+		<title lang="zh">看见中国2025-022</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227091800 +0800" stop="20261227093000 +0800">
+		<title lang="zh">跟着档案去旅行2026-052</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227093000 +0800" stop="20261227094200 +0800">
+		<title lang="zh">反腐前线（教育）2026-021（播出版）</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227094200 +0800" stop="20261227100200 +0800">
+		<title lang="zh">先锋视界2026-360</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227100200 +0800" stop="20261227104700 +0800">
+		<title lang="zh">诗画江南2026-017</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227104700 +0800" stop="20261227110200 +0800">
+		<title lang="zh">之江先锋（之江）2026-309</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227110200 +0800" stop="20261227110200 +0800">
+		<title lang="zh">智驾方向盘公益广告</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227110200 +0800" stop="20261227113200 +0800">
+		<title lang="zh">红色档案（数码）2022-361</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227113200 +0800" stop="20261227115200 +0800">
+		<title lang="zh">先锋视界2026-360</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227115200 +0800" stop="20261227115600 +0800">
+		<title lang="zh">梦想小镇宣传片</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227115600 +0800" stop="20261227124100 +0800">
+		<title lang="zh">诗画江南2026-017</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227124100 +0800" stop="20261227124500 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之深渊</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227124500 +0800" stop="20261227125700 +0800">
+		<title lang="zh">跟着档案去旅行2026-052</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227125700 +0800" stop="20261227132700 +0800">
+		<title lang="zh">红色档案（数码）2022-361</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227132700 +0800" stop="20261227133100 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之天赋觉醒</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227133100 +0800" stop="20261227141900 +0800">
+		<title lang="zh">看见中国2025-023</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227141900 +0800" stop="20261227142000 +0800">
+		<title lang="zh">广电公益宣传片之巧劲</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227142000 +0800" stop="20261227143200 +0800">
+		<title lang="zh">反腐前线（教育）2026-021（播出版）</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227143200 +0800" stop="20261227145200 +0800">
+		<title lang="zh">先锋视界2026-360</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227145200 +0800" stop="20261227145500 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之电子烟</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227145500 +0800" stop="20261227154000 +0800">
+		<title lang="zh">诗画江南2026-017</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227154000 +0800" stop="20261227154400 +0800">
+		<title lang="zh">梦想小镇宣传片</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227154400 +0800" stop="20261227155900 +0800">
+		<title lang="zh">之江先锋（之江）2026-309</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227155900 +0800" stop="20261227160200 +0800">
+		<title lang="zh">徐霞客公益广告</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227160200 +0800" stop="20261227163200 +0800">
+		<title lang="zh">红色档案（数码）2022-361</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227163200 +0800" stop="20261227163300 +0800">
+		<title lang="zh">广电公益宣传片之运动避坑</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227163300 +0800" stop="20261227165300 +0800">
+		<title lang="zh">先锋视界2026-360</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227165300 +0800" stop="20261227165600 +0800">
+		<title lang="zh">阅读底气公益广告</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227165600 +0800" stop="20261227174400 +0800">
+		<title lang="zh">看见中国2025-023</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227174400 +0800" stop="20261227174800 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之深渊</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227174800 +0800" stop="20261227180000 +0800">
+		<title lang="zh">跟着档案去旅行2026-052</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227180000 +0800" stop="20261227184500 +0800">
+		<title lang="zh">诗画江南2026-017</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227184500 +0800" stop="20261227184700 +0800">
+		<title lang="zh">银发利剑公益广告</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227184700 +0800" stop="20261227185700 +0800">
+		<title lang="zh">党建播报（之江）2026-151</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227185700 +0800" stop="20261227190000 +0800">
+		<title lang="zh">影像杭州宣传片</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227190000 +0800" stop="20261227193000 +0800">
+		<title lang="zh">红色档案（数码）2022-362</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227193000 +0800" stop="20261227201800 +0800">
+		<title lang="zh">看见中国2025-024</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227201800 +0800" stop="20261227203000 +0800">
+		<title lang="zh">乡村振兴浙江行2026-052</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227203000 +0800" stop="20261227204000 +0800">
+		<title lang="zh">12.27时代先锋</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227204000 +0800" stop="20261227210000 +0800">
+		<title lang="zh">先锋视界2026-361</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227210000 +0800" stop="20261227214500 +0800">
+		<title lang="zh">诗画江南2026-018</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227214500 +0800" stop="20261227220000 +0800">
+		<title lang="zh">之江先锋（之江）2026-310</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227220000 +0800" stop="20261227220300 +0800">
+		<title lang="zh">广电公益宣传片之浙BA</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227220300 +0800" stop="20261227223200 +0800">
+		<title lang="zh">公共特别节目2025-006（党课开讲啦）</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227223200 +0800" stop="20261227223300 +0800">
+		<title lang="zh">青少年健康公益宣传之博物馆7.21起</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227223300 +0800" stop="20261227225300 +0800">
+		<title lang="zh">先锋视界2026-361</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227225300 +0800" stop="20261227225600 +0800">
+		<title lang="zh">今朝儿童节公益广告</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227225600 +0800" stop="20261227234400 +0800">
+		<title lang="zh">看见中国2025-024</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227234400 +0800" stop="20261227234600 +0800">
+		<title lang="zh">禁毒短视频公益宣传片之别让药变毒</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227234600 +0800" stop="20261227235800 +0800">
+		<title lang="zh">乡村振兴浙江行2026-052</title>
+	</programme>
+	<programme channel="浙江数码时代" start="20261227235800 +0800" stop="20261227235900 +0800">
+		<title lang="zh">毕业季公益广告</title>
 	</programme>
 	<channel id="浙江民生">
 		<display-name lang="zh">浙江民生</display-name>
